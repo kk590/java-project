@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Student ID App - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#007bff",
+                        "background-light": "#f8f9fa",
+                        "background-dark": "#0f1923",
+                        "text-light": "#343a40",
+                        "text-dark": "#f8f9fa"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex min-h-screen flex-col items-center justify-center p-4">
+<!-- Toast Notification Placeholder -->
+<div class="fixed top-5 z-50 w-full max-w-sm px-4" id="toast-placeholder">
+<!-- Example Error Toast -->
+<!-- <div class="flex items-center gap-4 rounded-lg bg-red-500 p-4 text-white">
+                <span class="material-symbols-outlined">error</span>
+                <p class="font-medium">Incorrect password. Please try again.</p>
+            </div> -->
+<!-- Example Success Toast -->
+<!-- <div class="flex items-center gap-4 rounded-lg bg-green-500 p-4 text-white">
+                <span class="material-symbols-outlined">check_circle</span>
+                <p class="font-medium">Login successful!</p>
+            </div> -->
+</div>
+<div class="w-11/12 max-w-sm md:w-full md:max-w-[350px]">
+<div class="mb-8 flex justify-center">
+<div class="flex h-16 w-16 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-4xl">
+                        school
+                    </span>
+</div>
+</div>
+<div class="flex flex-wrap justify-center gap-3 p-4 text-center">
+<p class="w-full text-2xl font-bold tracking-tight text-text-light dark:text-text-dark">Log in to your account</p>
+</div>
+<form class="space-y-6">
+<div class="flex flex-col">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal pb-2">Email Address</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-[#ced4da] bg-white px-4 py-3 text-text-light placeholder:text-[#6c757d] focus:border-primary focus:ring-2 focus:ring-primary/30 dark:bg-background-dark dark:border-[#495057] dark:text-text-dark" placeholder="Enter your email" type="email" value=""/>
+</label>
+</div>
+<div class="flex flex-col">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal pb-2">Password</p>
+<div class="relative flex w-full flex-1 items-center">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-[#ced4da] bg-white py-3 pl-4 pr-12 text-text-light placeholder:text-[#6c757d] focus:border-primary focus:ring-2 focus:ring-primary/30 dark:bg-background-dark dark:border-[#495057] dark:text-text-dark" placeholder="Enter your password" type="password" value=""/>
+<button class="absolute inset-y-0 right-0 flex items-center pr-4 text-[#6c757d] hover:text-primary" type="button">
+<span class="material-symbols-outlined">
+                                    visibility
+                                </span>
+</button>
+</div>
+</label>
+<a class="mt-2 text-right text-sm text-primary hover:underline" href="#">Forgot your password?</a>
+</div>
+<div class="flex justify-center pt-2">
+<button class="flex w-11/12 max-w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary py-3 px-5 text-base font-bold text-white transition-colors hover:bg-blue-600 md:w-[350px]">
+<span class="truncate">Log in</span>
+</button>
+</div>
+</form>
+<div class="mt-8 text-center">
+<p class="text-sm text-text-light dark:text-text-dark">
+                    Don't have an account? 
+                    <a class="font-medium text-primary hover:underline" href="#">Register now</a>
+</p>
+</div>
+</div>
+</div>
+</body></html>

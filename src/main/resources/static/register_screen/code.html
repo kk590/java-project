@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Register - Student ID App</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#007bff",
+              "background-light": "#f8f9fa",
+              "background-dark": "#0f1923",
+              "text-light": "#343a40",
+              "text-dark": "#f8f9fa",
+              "error": "#dc3545",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "1rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex min-h-screen w-full flex-col items-center justify-center p-4">
+<!-- Toast Placeholder -->
+<div class="absolute top-4 right-4 z-50">
+<!-- Toast messages will be injected here -->
+</div>
+<div class="w-full max-w-[90%] md:max-w-[350px] space-y-6">
+<div class="text-center">
+<h1 class="text-2xl font-bold">Create Your Student ID</h1>
+</div>
+<!-- Error Banner -->
+<div class="hidden rounded border border-error bg-error/10 p-4 text-center text-error" id="error-banner">
+<p>Please correct the errors below.</p>
+</div>
+<div class="space-y-4">
+<label class="flex flex-col">
+<p class="text-base font-medium pb-2">Student Number</p>
+<input class="form-input w-full rounded border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 p-3 text-base focus:border-primary focus:ring-2 focus:ring-primary/50 transition-all duration-200" placeholder="Enter your student number" type="text"/>
+</label>
+<label class="flex flex-col">
+<p class="text-base font-medium pb-2">Full Name</p>
+<input class="form-input w-full rounded border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 p-3 text-base focus:border-primary focus:ring-2 focus:ring-primary/50 transition-all duration-200" placeholder="Enter your full name" type="text"/>
+</label>
+<label class="flex flex-col">
+<p class="text-base font-medium pb-2">Email Address</p>
+<input class="form-input w-full rounded border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 p-3 text-base focus:border-primary focus:ring-2 focus:ring-primary/50 transition-all duration-200" placeholder="Enter your email address" type="email"/>
+</label>
+<label class="flex flex-col">
+<p class="text-base font-medium pb-2">Password</p>
+<div class="relative w-full">
+<input class="form-input w-full rounded border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 p-3 text-base focus:border-primary focus:ring-2 focus:ring-primary/50 transition-all duration-200" placeholder="Enter your password" type="password"/>
+</div>
+</label>
+<label class="flex flex-col">
+<p class="text-base font-medium pb-2">Confirm Password</p>
+<div class="relative w-full">
+<input class="form-input w-full rounded border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 p-3 text-base focus:border-primary focus:ring-2 focus:ring-primary/50 transition-all duration-200" placeholder="Confirm your password" type="password"/>
+</div>
+</label>
+<div class="flex flex-col space-y-2">
+<p class="text-base font-medium">Upload Your Photo</p>
+<div class="flex items-center space-x-4">
+<div class="w-24 h-24 rounded-lg bg-gray-200 dark:bg-gray-700 flex items-center justify-center text-gray-500" id="image-preview">
+<span class="material-symbols-outlined text-4xl">
+                                person
+                            </span>
+</div>
+<label class="cursor-pointer rounded bg-primary/20 px-4 py-2 text-primary hover:bg-primary/30 transition-colors" for="file-upload">
+                            Choose File
+                        </label>
+<input accept="image/*" class="hidden" id="file-upload" type="file"/>
+</div>
+</div>
+<button class="w-full md:w-[350px] bg-primary text-white font-bold py-3 px-4 rounded hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:ring-offset-2 dark:focus:ring-offset-background-dark transition-all duration-200 mx-auto block">
+                    Register
+                </button>
+</div>
+</div>
+</div>
+</body></html>

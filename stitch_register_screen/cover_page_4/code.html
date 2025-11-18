@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html class="light" lang="en" style="scroll-behavior: smooth;"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DIGI-STUDENT ID</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#007BFF",
+                        "background-light": "#FFFFFF",
+                        "background-dark": "#0f1923",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                      'lg-strong': '0 10px 15px -3px rgb(0 0 0 / 0.2), 0 4px 6px -4px rgb(0 0 0 / 0.2)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+        .bg-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23e9e9e9' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            background-attachment: fixed;
+        }
+        .dark .bg-pattern {
+             background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%232d3748' fill-opacity='0.2'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        .feature-item .tooltip {
+            visibility: hidden;
+            opacity: 0;
+            transition: opacity 0.3s, visibility 0.3s;
+        }
+        .feature-item:hover .tooltip {
+            visibility: visible;
+            opacity: 1;
+        }
+        .demo-button {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(0, 123, 255, 0.7);
+            }
+            70% {
+                transform: scale(1.05);
+                box-shadow: 0 0 0 10px rgba(0, 123, 255, 0);
+            }
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden bg-pattern" id="home">
+<nav class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm shadow-md">
+<div class="mx-auto flex max-w-[350px] items-center justify-between px-4 py-2">
+<a class="text-sm font-bold text-black dark:text-white" href="#home">Home</a>
+<a class="text-sm font-bold text-black dark:text-white" href="#features">Features</a>
+<a class="text-sm font-bold text-black dark:text-white" href="#about">About</a>
+</div>
+</nav>
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col w-full max-w-[350px] flex-1 px-4">
+<div class="flex flex-col items-center text-center gap-2 pt-8 pb-4 transition-all duration-500 group-hover/design-root:[text-shadow:0_0_8px_rgba(0,123,255,0.3)]">
+<p class="text-black dark:text-white text-2xl font-bold leading-tight tracking-tighter">📚 DIGI-STUDENT ID</p>
+<p class="text-zinc-800 dark:text-zinc-300 text-base font-normal leading-normal">Your university ID card in your pocket</p>
+</div>
+<div class="relative w-full @container py-3 h-[450px]">
+<div class="absolute top-[10%] left-[5%] w-[60%] rotate-[-15deg] transition-all duration-500 ease-in-out group-hover/design-root:rotate-[-20deg] group-hover/design-root:scale-105 group-hover/design-root:-translate-x-2">
+<div class="w-full gap-1 overflow-hidden bg-background-light dark:bg-background-dark @[480px]:gap-2 aspect-[2/3] flex border border-zinc-200 dark:border-zinc-700 rounded-xl shadow-lg-strong">
+<div class="w-full bg-center bg-no-repeat bg-cover aspect-auto rounded-xl flex-1" data-alt="A placeholder image of a digital student ID card." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCaWzaJLPYeRnFF3acYjAuw0WvQUDTwZBxGdgJEYbU-GlSLpkVgUFSvWOy0fkSnBYndCqFDuqxNQ0uE3EeMl59joSTPxh1zVsNXxVkeM5g17BVMG7UgbVNIDCH8kyskUBSum5XU6UneUIkoZmmWkY9j0o8dg7GHF3v5w0qlllGqvPU4ljlqTCCdB5JCEOB-iGRSRb2IlqWY-iC6AB8lHM99jaDrJKBaUsNeB-jM6Dlkhzc45SKu4ZZI0o9Le0DXipA-lF4OsktuJydD");'></div>
+</div>
+</div>
+<div class="absolute bottom-[10%] right-[5%] w-[65%] rotate-[10deg] transition-all duration-500 ease-in-out group-hover/design-root:rotate-[15deg] group-hover/design-root:scale-105 group-hover/design-root:translate-x-2">
+<div class="w-full gap-1 overflow-hidden bg-background-light dark:bg-background-dark @[480px]:gap-2 aspect-[2/3] flex border border-zinc-200 dark:border-zinc-700 rounded-xl shadow-lg-strong">
+<div class="w-full bg-center bg-no-repeat bg-cover aspect-auto rounded-xl flex-1" data-alt="A placeholder image of a digital student ID card." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB3gde_powEBmA-lz6vmkuVf3MRXCdytv-Vki9Cu6iw2jlDOg_SctpvqnYq5-tlMqBXbYYSolNAXBBEafEKmnuIIq0sokEGCr1sYbRqMNFRFF4Bld2Ha0jyS0gTLceol8hzMHFgH1-sBozq5Pnx90oksVkIeHz8KR7hY-UGhUWytbNhI-KwT5NqZNb0cNhLhGtjnqRjCfMt5dOKozSY7c9od30ulMjPPXK39zBnaSkwXCwsaF3ddlTjZI6cpgaLyM2IndBqcE-m34eF");'></div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-3 py-6" id="features">
+<div class="feature-item relative flex items-center gap-4 bg-transparent p-3 rounded-lg transition-all duration-300">
+<div class="feature-icon text-white flex items-center justify-center rounded-full bg-primary shrink-0 size-8 transition-all duration-300">
+<span class="material-symbols-outlined text-base">person</span>
+</div>
+<p class="text-black dark:text-white text-base font-normal leading-normal flex-1 transition-colors duration-300">Register &amp; Login</p>
+<div class="tooltip absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-max rounded-md bg-zinc-800 px-3 py-1 text-sm text-white dark:bg-zinc-700">Easy account creation and access.</div>
+</div>
+<div class="feature-item relative flex items-center gap-4 bg-transparent p-3 rounded-lg transition-all duration-300">
+<div class="feature-icon text-white flex items-center justify-center rounded-full bg-primary shrink-0 size-8 transition-all duration-300">
+<span class="material-symbols-outlined text-base">lock</span>
+</div>
+<p class="text-black dark:text-white text-base font-normal leading-normal flex-1 transition-colors duration-300">Secure photo storage</p>
+<div class="tooltip absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-max rounded-md bg-zinc-800 px-3 py-1 text-sm text-white dark:bg-zinc-700">Your data is safe with us.</div>
+</div>
+<div class="feature-item relative flex items-center gap-4 bg-transparent p-3 rounded-lg transition-all duration-300">
+<div class="feature-icon text-white flex items-center justify-center rounded-full bg-primary shrink-0 size-8 transition-all duration-300">
+<span class="material-symbols-outlined text-base">print</span>
+</div>
+<p class="text-black dark:text-white text-base font-normal leading-normal flex-1 transition-colors duration-300">Printable ID card</p>
+<div class="tooltip absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-max rounded-md bg-zinc-800 px-3 py-1 text-sm text-white dark:bg-zinc-700">Get a physical copy anytime.</div>
+</div>
+</div>
+<button class="demo-button flex items-center justify-center gap-2 bg-primary text-white font-bold py-3 px-6 rounded-full w-full hover:bg-primary/90 transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-primary/40 active:scale-100">
+<span class="material-symbols-outlined transition-transform duration-300 group-hover/button:rotate-90">play_arrow</span>
+                        Try the demo
+                    </button>
+<footer class="py-8 mt-auto" id="about">
+<div class="flex flex-col items-center gap-4 text-center">
+<div class="w-24 h-24 bg-zinc-200 dark:bg-zinc-800 rounded-xl flex items-center justify-center border border-zinc-300 dark:border-zinc-700 transition-all duration-300 hover:scale-105 hover:shadow-lg">
+<img alt="QR Code" class="rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxOFx77P7nW8GsyBvUkRA5AASseRrpvtMwJSscmv9t30WPjpggX_5EjwMGWg2QV3q0stZRzdfCWuIt22GTVh9vkQcaXR9NovgAbNeEsmmfxPQeq1WYUKeoCMcrgVAbidxGncNAxK8OIYa09jbTzp6bdXoEo2CDOfqo95vxmucOCp0Nu0XS7ByhcYjWeVtpbvuRgf8Vg0Tq1x5XMW2qek_mQnnZljlCz_-KnCwFGrROgbruvrXMN6rKnjs_VALLiX-3_0BjU75GVziE"/>
+</div>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm transition-colors duration-300 hover:text-primary dark:hover:text-primary">Developed by: Alex Doe © 2025</p>
+</div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+</body></html>
